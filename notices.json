@@ -1,6 +1,16 @@
 {
   "notices": [
     {
+      "id": "2026-12-24-app-1-1-23",
+      "kind": "update",
+      "title": "1.1.23 版更新內容",
+      "body": "・更新題庫與解析。",
+      "startsAt": null,
+      "endsAt": "2027-01-31T23:59:59+08:00",
+      "minVersion": "1.1.15",
+      "maxVersion": "1.1.23"
+    },
+    {
       "id": "2026-12-17-app-1-1-22",
       "kind": "update",
       "title": "1.1.22 版更新內容",
